@@ -26,6 +26,13 @@ const projects = [
     tools: "HTML, CSS, JS, Tailwind, Three.js, Flask, SQL",
     image: "/images/student_performance.png",
     link: "https://student-performance-prediction-rho.vercel.app/"
+  },
+  {
+    name: "SANKET",
+    category: "Landslide Early Warning System",
+    tools: "React, CesiumJS, rainfall tracking, 3D risk maps, road condition reports",
+    image: "/images/sanket.png",
+    link: "https://sanket-2-two.vercel.app/"
   }
 ];
 
